@@ -1,0 +1,314 @@
+% PBN 2.0
+% EXPORT
+% 
+% <META  name=Generator                  content="Magic Contest">
+% <META  name=Version                    content="4.14.2">
+% <META  name=Author                     content="www.brenning.se">
+% 
+% <META  name=Licencee                   content="Bridge Federation of India">
+% <META  name=Arranger                   content="Bridge Federation of India">
+% <META  name=Signature                  content="Bridge Federation of India">
+% <META  name=Created                    content="2025-10-18 12:38:53">
+% 
+% <META  name=ContestDate                content="2025-10-18">
+% <META  name=ContestName                content="Trial Run - 1:2">
+% <META  name=ContestType                content="2">
+% <META  name=ScoringType                content="IMP;Cross2">
+% <META  name=Barometer                  content="Y">
+% <META  name=TournamentDirector         content="">
+% 
+% <META  name=TableCount                 content="4">
+% <META  name=PairCount                  content="8">
+% <META  name=PhantomCount               content="0">
+% <META  name=BoardCount                 content="10">
+% <META  name=RoundCount                 content="1">
+% <META  name=BoardCountSession          content="10">
+% <META  name=BoardCountSessionMax       content="10">
+% <META  name=Average                    content="">
+% <META  name=HandicapPercentageAverage  content="">
+% 
+% <META  name=Strata                     content="">
+% <META  name=StrataHcpLevel             content="">
+% 
+% <META  name=CRCategoryID               content="">
+% <META  name=Factor                     content="">
+% <META  name=FactorReason               content="">
+% <META  name=ContestID                  content="1195245567">
+% <META  name=SerialNumber               content="">
+% <META  name=PlayerCategoryCount        content="">
+% 
+% <META  name=CRMultiSession             content="">
+% <META  name=CRMultiSessionID           content="">
+% <META  name=CRSession                  content="">
+% <META  name=CRSessionCount             content="">
+% <META  name=CRCutAfterSession          content="">
+% <META  name=CRReportMPAfter            content="">
+% 
+[Event "Trial Run - 1:2"]
+[Site "Bridge Federation of India"]
+[Date "2025.10.18"]
+[Board "11"]
+[West ""]
+[North ""]
+[East ""]
+[South ""]
+[Dealer "S"]
+[Vulnerable "None"]
+[Deal ""]
+[Scoring "IMP;Cross2"]
+[Declarer ""]
+[Contract ""]
+[Result ""]
+[Competition "Pairs"]
+[EventDate "2025.10.18"]
+[Round "1.2"]
+[Annotator "Bridge Federation of India"]
+[Application "Magic Contest - Read more at www.brenning.se"]
+[TotalScoreTable "Rank\1R;PairId\3R;Section\3R;Table\1R;Direction\5R;TotalScoreIMP\5R;Names\43L;NrBoards\2R;Team\14L;MemberID1\8R;MemberID2\8R"]
+1 302 "B" 2 "E-W"  1.63 "Rana Roy - Ashis Malhotra"                 10 "Hemant Jalan" "703517" "706743"
+2   1 "A" 1 "N-S"  1.07 "Kavita Ajmira - Sujit Kumar Bhattacharjee" 10 "Carpe diem"   "708224" "700900"
+3 101 "B" 1 "N-S"  0.50 "Ranjan Bose - Tarun Manna"                 10 "UNIQUE"       "707307" "707478"
+4   2 "A" 2 "N-S"  0.07 "Sukamal Das - Soumadeep Ghosh"             10 "Hemant Jalan" "701741" "707936"
+5 202 "A" 2 "E-W" -0.07 "Jesal Dabriwala - Shambhu Nath Ghosh"      10 "CHALLENGERS"  "401551" "702866"
+6 301 "B" 1 "E-W" -0.50 "Prasun Kumar Mukherjee - Subir Majumdar"   10 "Carpe diem"   "706704" "703051"
+7 201 "A" 1 "E-W" -1.07 "Bhola Nath Ghosh - Dipak Kumar Paul"       10 "UNIQUE"       "705408" "705410"
+8 102 "B" 2 "N-S" -1.63 "Binod Kumar Shaw - Biswajit Poddar"        10 "CHALLENGERS"  "707768" "702867"
+[ScoreTable "Section\3R;Table\1R;Round\1R;PairId_NS\3R;PairId_EW\3R;Contract\4L;Declarer\1R;Result\2R;Lead\3L;Score_NS\6R;Score_EW\5R;IMP_NS\3R;IMP_EW\3R"]
+"B" 2 1 102 302 4S   N 10 D8   "420"     -  30 -30
+"A" 1 1   1 201 3D   N  9 S6   "110"     -   7  -7
+"B" 1 1 101 301 4N   W  9 C3    "50"     -   0   0
+"A" 2 1   2 202 3N   E 13 CQ       - "520" -37  37
+
+[Event "Trial Run - 1:2"]
+[Site "Bridge Federation of India"]
+[Date "2025.10.18"]
+[Board "12"]
+[West ""]
+[North ""]
+[East ""]
+[South ""]
+[Dealer "W"]
+[Vulnerable "NS"]
+[Deal ""]
+[Scoring "IMP;Cross2"]
+[Declarer ""]
+[Contract ""]
+[Result ""]
+[Competition "Pairs"]
+[EventDate "2025.10.18"]
+[Round "1.2"]
+[Annotator "Bridge Federation of India"]
+[Application "Magic Contest - Read more at www.brenning.se"]
+[ScoreTable "Section\3R;Table\1R;Round\1R;PairId_NS\3R;PairId_EW\3R;Contract\4L;Declarer\1R;Result\2R;Lead\3L;Score_NS\6R;Score_EW\5R;IMP_NS\3R;IMP_EW\3R"]
+"A" 1 1   1 201 4S   N 13 C9   "710"     -  39 -39
+"A" 2 1   2 202 1S   S  8 SA   "110"     -   0   0
+"B" 1 1 101 301 1H   S  7 CK    "80"     -  -2   2
+"B" 2 1 102 302 4H   W 10 C2       - "420" -37  37
+
+[Event "Trial Run - 1:2"]
+[Site "Bridge Federation of India"]
+[Date "2025.10.18"]
+[Board "13"]
+[West ""]
+[North ""]
+[East ""]
+[South ""]
+[Dealer "N"]
+[Vulnerable "All"]
+[Deal ""]
+[Scoring "IMP;Cross2"]
+[Declarer ""]
+[Contract ""]
+[Result ""]
+[Competition "Pairs"]
+[EventDate "2025.10.18"]
+[Round "1.2"]
+[Annotator "Bridge Federation of India"]
+[Application "Magic Contest - Read more at www.brenning.se"]
+[ScoreTable "Section\3R;Table\1R;Round\1R;PairId_NS\3R;PairId_EW\3R;Contract\4L;Declarer\1R;Result\2R;Lead\3L;Score_NS\6R;Score_EW\5R;IMP_NS\3R;IMP_EW\3R"]
+"A" 2 1   2 202 6H   S 13 CT  "1460"     -  51 -51
+"A" 1 1   1 201 2D   E 11 HK       - "150" -15  15
+"B" 1 1 101 301 4D   W 13 C8       - "190" -18  18
+"B" 2 1 102 302 1C   E 13 HA       - "190" -18  18
+
+[Event "Trial Run - 1:2"]
+[Site "Bridge Federation of India"]
+[Date "2025.10.18"]
+[Board "14"]
+[West ""]
+[North ""]
+[East ""]
+[South ""]
+[Dealer "E"]
+[Vulnerable "None"]
+[Deal ""]
+[Scoring "IMP;Cross2"]
+[Declarer ""]
+[Contract ""]
+[Result ""]
+[Competition "Pairs"]
+[EventDate "2025.10.18"]
+[Round "1.2"]
+[Annotator "Bridge Federation of India"]
+[Application "Magic Contest - Read more at www.brenning.se"]
+[ScoreTable "Section\3R;Table\1R;Round\1R;PairId_NS\3R;PairId_EW\3R;Contract\4L;Declarer\1R;Result\2R;Lead\3L;Score_NS\6R;Score_EW\5R;IMP_NS\3R;IMP_EW\3R"]
+"A" 1 1   1 201 4C   N 13 S9   "190"     -  24 -24
+"A" 2 1   2 202 2H   E  8 C4       - "110"  -4   4
+"B" 2 1 102 302 1D   S  4 C5       - "150"  -8   8
+"B" 1 1 101 301 2DX  E  8 C9       - "180" -12  12
+
+[Event "Trial Run - 1:2"]
+[Site "Bridge Federation of India"]
+[Date "2025.10.18"]
+[Board "15"]
+[West ""]
+[North ""]
+[East ""]
+[South ""]
+[Dealer "S"]
+[Vulnerable "NS"]
+[Deal ""]
+[Scoring "IMP;Cross2"]
+[Declarer ""]
+[Contract ""]
+[Result ""]
+[Competition "Pairs"]
+[EventDate "2025.10.18"]
+[Round "1.2"]
+[Annotator "Bridge Federation of India"]
+[Application "Magic Contest - Read more at www.brenning.se"]
+[ScoreTable "Section\3R;Table\1R;Round\1R;PairId_NS\3R;PairId_EW\3R;Contract\4L;Declarer\1R;Result\2R;Lead\3L;Score_NS\6R;Score_EW\5R;IMP_NS\3R;IMP_EW\3R"]
+"B" 1 1 101 301 4C   N 13 C5   "190"     -  18 -18
+"A" 2 1   2 202 1C   S  7 SJ    "70"     -   7  -7
+"B" 2 1 102 302 2N   E  8 D2       - "120" -12  12
+"A" 1 1   1 201 3D   W 10 C5       - "130" -13  13
+
+[Event "Trial Run - 1:2"]
+[Site "Bridge Federation of India"]
+[Date "2025.10.18"]
+[Board "16"]
+[West ""]
+[North ""]
+[East ""]
+[South ""]
+[Dealer "W"]
+[Vulnerable "EW"]
+[Deal ""]
+[Scoring "IMP;Cross2"]
+[Declarer ""]
+[Contract ""]
+[Result ""]
+[Competition "Pairs"]
+[EventDate "2025.10.18"]
+[Round "1.2"]
+[Annotator "Bridge Federation of India"]
+[Application "Magic Contest - Read more at www.brenning.se"]
+[ScoreTable "Section\3R;Table\1R;Round\1R;PairId_NS\3R;PairId_EW\3R;Contract\4L;Declarer\1R;Result\2R;Lead\3L;Score_NS\6R;Score_EW\5R;IMP_NS\3R;IMP_EW\3R"]
+"B" 2 1 102 302 3NX  S  9 D4   "550"     -  35 -35
+"B" 1 1 101 301 2S   N  8 HA   "110"     -   2  -2
+"A" 1 1   1 201 1D   W  7 H8       -  "70" -13  13
+"A" 2 1   2 202 1D   S  3 H3       - "200" -24  24
+
+[Event "Trial Run - 1:2"]
+[Site "Bridge Federation of India"]
+[Date "2025.10.18"]
+[Board "17"]
+[West ""]
+[North ""]
+[East ""]
+[South ""]
+[Dealer "N"]
+[Vulnerable "None"]
+[Deal ""]
+[Scoring "IMP;Cross2"]
+[Declarer ""]
+[Contract ""]
+[Result ""]
+[Competition "Pairs"]
+[EventDate "2025.10.18"]
+[Round "1.2"]
+[Annotator "Bridge Federation of India"]
+[Application "Magic Contest - Read more at www.brenning.se"]
+[ScoreTable "Section\3R;Table\1R;Round\1R;PairId_NS\3R;PairId_EW\3R;Contract\4L;Declarer\1R;Result\2R;Lead\3L;Score_NS\6R;Score_EW\5R;IMP_NS\3R;IMP_EW\3R"]
+"B" 1 1 101 301 3D   W  9 CT       - "110"  11 -11
+"A" 1 1   1 201 3H   E  9 S8       - "140"   7  -7
+"A" 2 1   2 202 4D   E 11 C6       - "150"   7  -7
+"B" 2 1 102 302 4H   W 12 DK       - "480" -25  25
+
+[Event "Trial Run - 1:2"]
+[Site "Bridge Federation of India"]
+[Date "2025.10.18"]
+[Board "18"]
+[West ""]
+[North ""]
+[East ""]
+[South ""]
+[Dealer "E"]
+[Vulnerable "NS"]
+[Deal ""]
+[Scoring "IMP;Cross2"]
+[Declarer ""]
+[Contract ""]
+[Result ""]
+[Competition "Pairs"]
+[EventDate "2025.10.18"]
+[Round "1.2"]
+[Annotator "Bridge Federation of India"]
+[Application "Magic Contest - Read more at www.brenning.se"]
+[ScoreTable "Section\3R;Table\1R;Round\1R;PairId_NS\3R;PairId_EW\3R;Contract\4L;Declarer\1R;Result\2R;Lead\3L;Score_NS\6R;Score_EW\5R;IMP_NS\3R;IMP_EW\3R"]
+"A" 2 1   2 202 4CXX S 10 S5   "920"     -  46 -46
+"B" 1 1 101 301 3S   N 13 D7   "260"     -  16 -16
+"B" 2 1 102 302 4H   W 13 CA       - "510" -19  19
+"A" 1 1   1 201 6N   W 12 C5       - "990" -43  43
+
+[Event "Trial Run - 1:2"]
+[Site "Bridge Federation of India"]
+[Date "2025.10.18"]
+[Board "19"]
+[West ""]
+[North ""]
+[East ""]
+[South ""]
+[Dealer "S"]
+[Vulnerable "EW"]
+[Deal ""]
+[Scoring "IMP;Cross2"]
+[Declarer ""]
+[Contract ""]
+[Result ""]
+[Competition "Pairs"]
+[EventDate "2025.10.18"]
+[Round "1.2"]
+[Annotator "Bridge Federation of India"]
+[Application "Magic Contest - Read more at www.brenning.se"]
+[ScoreTable "Section\3R;Table\1R;Round\1R;PairId_NS\3R;PairId_EW\3R;Contract\4L;Declarer\1R;Result\2R;Lead\3L;Score_NS\6R;Score_EW\5R;IMP_NS\3R;IMP_EW\3R"]
+"B" 2 1 102 302 5HX  N 11 H3   "650"     -  34 -34
+"A" 1 1   1 201 3D   N  9 H9   "110"     -  -5   5
+"B" 1 1 101 301 1D   N  7 D3    "70"     -  -8   8
+"A" 2 1   2 202 1S   W  7 S2       -  "80" -21  21
+
+[Event "Trial Run - 1:2"]
+[Site "Bridge Federation of India"]
+[Date "2025.10.18"]
+[Board "20"]
+[West ""]
+[North ""]
+[East ""]
+[South ""]
+[Dealer "W"]
+[Vulnerable "All"]
+[Deal ""]
+[Scoring "IMP;Cross2"]
+[Declarer ""]
+[Contract ""]
+[Result ""]
+[Competition "Pairs"]
+[EventDate "2025.10.18"]
+[Round "1.2"]
+[Annotator "Bridge Federation of India"]
+[Application "Magic Contest - Read more at www.brenning.se"]
+[ScoreTable "Section\3R;Table\1R;Round\1R;PairId_NS\3R;PairId_EW\3R;Contract\4L;Declarer\1R;Result\2R;Lead\3L;Score_NS\6R;Score_EW\5R;IMP_NS\3R;IMP_EW\3R"]
+"A" 1 1   1 201 6H   N 13 C9  "1460"     -  44 -44
+"B" 1 1 101 301 3N   N  9 C2   "600"     -   8  -8
+"A" 2 1   2 202 3S   N 10 S5   "170"     - -23  23
+"B" 2 1 102 302 2N   E  7 HA   "100"     - -29  29

@@ -1,0 +1,230 @@
+<SCRIPT Language="JavaScript">
+
+    function hidecursor()
+    {
+        document.body.style.cursor = 'none';
+    }
+
+    function scrollbegin()
+    {
+        yDocStart    = 1;
+        nPauseBegin  = 15000;
+        nPauseMiddle = 15000;
+        nPauseEnd    = 15000;
+        setTimeout("scrolldown()", nPauseBegin);
+    }
+
+    function scrolldown()
+    {
+        yDocMax      = document.body.scrollHeight;
+        yWindowMax   = document.body.clientHeight;
+
+        if(yWindowMax >= yDocMax)
+        {
+            scrollend();
+            return;
+        }
+
+        yDoc = yDocStart + yWindowMax - 30;
+        scroll(1, yDoc);
+
+        if(yDoc < yDocMax)
+        {
+            yDocStart = yDoc;
+            setTimeout("scrolldown()", nPauseMiddle);
+        }
+        else  scrollend();
+    }
+
+    function scrollend()
+    {
+        window.location = "_display_a_2.htm?rl=true&r=" + Math.random();                                                                                                                                                                                        
+    }
+
+</SCRIPT>
+
+
+<html>
+
+
+<head>
+	<title></title>
+	<link href='_display_a_x.css' rel=stylesheet type=text/css>
+</head>
+
+
+<body class='p_1_body' onLoad="scrollbegin();">
+
+
+<!-- p_1 -->
+
+<table class='p_1_table'>
+
+
+<!-- b_1 -->
+
+	<tr class='b_1_tr'>
+		<td class='b_1_td'>
+			<table class='b_1_table'>
+				<tr>
+					<td class='b_1_td_lmr b_1_td_left'>Try with add table</td>
+					<td class='b_1_td_lmr b_1_td_right'>Session 2</td>
+				</tr>
+			</table>
+		</td>
+	</tr>
+
+
+<!-- b_2 -->
+
+	<tr class='b_2_tr'>
+		<td class='b_2_td'>
+			<table class='b_2_table'>
+				<tr>
+					<td class='b_2_td_lmr b_2_td_left'>2025-10-16</td>
+				</tr>
+			</table>
+		</td>
+	</tr>
+
+
+<!-- b_3 -->
+
+	<tr class='b_3_tr'>
+		<td class='b_3_td'>
+			<table class='b_3_table'>
+				<tr>
+					<td class='b_3_td_lmr b_3_td_left'>33 tables, 65 pairs, 1 phantom pair. Number of boards: 36. Average: 936.0. Bye (*) awards recorded percentage. Total score not levelled - some pairs («) have played fewer boards than others.</td>
+				</tr>
+			</table>
+		</td>
+	</tr>
+
+
+<!-- b_4 -->
+
+	<tr class='b_4_tr'>
+		<td class='b_4_td'>
+			<table class='b_4_table'>
+				<tr>
+				</tr>
+			</table>
+		</td>
+	</tr>
+
+
+<!-- b_5 -->
+
+	<tr class='b_5_tr'>
+		<td class='b_5_td'>
+			<table class='b_5_table'>
+				<tr>
+					<td class='d_1_td p_1_td b_5_td b_5_td_TotalRank d_1_td_title p_1_td_title b_5_td_title  b_5_td_frame_t b_5_td_title_TotalRank b_5_td_frame_l '>RANK</td>
+					<td class='d_1_td p_1_td b_5_td b_5_td_TotalScore d_1_td_title p_1_td_title b_5_td_title  b_5_td_frame_t b_5_td_title_TotalScore'>SCORE</td>
+					<td class='d_1_td p_1_td b_5_td b_5_td_TotalPercentage d_1_td_title p_1_td_title b_5_td_title  b_5_td_frame_t b_5_td_title_TotalPercentage'>%</td>
+					<td class='d_1_td p_1_td b_5_td b_5_td_PlayerNameCount d_1_td_title p_1_td_title b_5_td_title  b_5_td_frame_t b_5_td_title_PlayerNameCount b_5_td_frame_r '>NAME</td>
+				</tr>
+				<tr>
+					<td class='d_1_td p_1_td b_5_td b_5_td_TotalRank b_5_td_frame_l '>1</td>
+					<td class='d_1_td p_1_td b_5_td b_5_td_TotalScore'>1148.0</td>
+					<td class='d_1_td p_1_td b_5_td b_5_td_TotalPercentage'>61.3</td>
+					<td class='d_1_td p_1_td b_5_td b_5_td_PlayerNameCount b_5_td_frame_r '>&nbsp; Ratna Tadepalli - Sadhana Gupta</td>
+				</tr>
+				<tr>
+					<td class='d_1_td p_1_td b_5_td b_5_td_TotalRank d_1_td_banding p_1_td_banding b_5_td_banding b_5_td_banding_TotalRank b_5_td_frame_l '>2</td>
+					<td class='d_1_td p_1_td b_5_td b_5_td_TotalScore d_1_td_banding p_1_td_banding b_5_td_banding b_5_td_banding_TotalScore'>1106.0</td>
+					<td class='d_1_td p_1_td b_5_td b_5_td_TotalPercentage d_1_td_banding p_1_td_banding b_5_td_banding b_5_td_banding_TotalPercentage'>59.1</td>
+					<td class='d_1_td p_1_td b_5_td b_5_td_PlayerNameCount d_1_td_banding p_1_td_banding b_5_td_banding b_5_td_banding_PlayerNameCount b_5_td_frame_r '>&nbsp; Abdi Naffar - Ajit Saldanha</td>
+				</tr>
+				<tr>
+					<td class='d_1_td p_1_td b_5_td b_5_td_TotalRank b_5_td_frame_l '>3</td>
+					<td class='d_1_td p_1_td b_5_td b_5_td_TotalScore'>1104.4</td>
+					<td class='d_1_td p_1_td b_5_td b_5_td_TotalPercentage'>59.0</td>
+					<td class='d_1_td p_1_td b_5_td b_5_td_PlayerNameCount b_5_td_frame_r '>&nbsp; Shankar Chatterjee - Rakesh Bagga</td>
+				</tr>
+				<tr>
+					<td class='d_1_td p_1_td b_5_td b_5_td_TotalRank d_1_td_banding p_1_td_banding b_5_td_banding b_5_td_banding_TotalRank b_5_td_frame_l '>4</td>
+					<td class='d_1_td p_1_td b_5_td b_5_td_TotalScore d_1_td_banding p_1_td_banding b_5_td_banding b_5_td_banding_TotalScore'>1067.1</td>
+					<td class='d_1_td p_1_td b_5_td b_5_td_TotalPercentage d_1_td_banding p_1_td_banding b_5_td_banding b_5_td_banding_TotalPercentage'>57.0</td>
+					<td class='d_1_td p_1_td b_5_td b_5_td_PlayerNameCount d_1_td_banding p_1_td_banding b_5_td_banding b_5_td_banding_PlayerNameCount b_5_td_frame_r '>&nbsp; Dilip Kr Sarma - Abani Baruah</td>
+				</tr>
+				<tr>
+					<td class='d_1_td p_1_td b_5_td b_5_td_TotalRank b_5_td_frame_l '>5</td>
+					<td class='d_1_td p_1_td b_5_td b_5_td_TotalScore'>1064.6</td>
+					<td class='d_1_td p_1_td b_5_td b_5_td_TotalPercentage'>56.9</td>
+					<td class='d_1_td p_1_td b_5_td b_5_td_PlayerNameCount b_5_td_frame_r '>&nbsp; Arun M Bapat - Gopinath Manna</td>
+				</tr>
+				<tr>
+					<td class='d_1_td p_1_td b_5_td b_5_td_TotalRank d_1_td_banding p_1_td_banding b_5_td_banding b_5_td_banding_TotalRank b_5_td_frame_l '>6</td>
+					<td class='d_1_td p_1_td b_5_td b_5_td_TotalScore d_1_td_banding p_1_td_banding b_5_td_banding b_5_td_banding_TotalScore'>1059.8</td>
+					<td class='d_1_td p_1_td b_5_td b_5_td_TotalPercentage d_1_td_banding p_1_td_banding b_5_td_banding b_5_td_banding_TotalPercentage'>56.6</td>
+					<td class='d_1_td p_1_td b_5_td b_5_td_PlayerNameCount d_1_td_banding p_1_td_banding b_5_td_banding b_5_td_banding_PlayerNameCount b_5_td_frame_r '>&nbsp; Prabhat Kumar Gupta - R Chandramohan</td>
+				</tr>
+				<tr>
+					<td class='d_1_td p_1_td b_5_td b_5_td_TotalRank b_5_td_frame_l '>7</td>
+					<td class='d_1_td p_1_td b_5_td b_5_td_TotalScore'>1043.8</td>
+					<td class='d_1_td p_1_td b_5_td b_5_td_TotalPercentage'>55.8</td>
+					<td class='d_1_td p_1_td b_5_td b_5_td_PlayerNameCount b_5_td_frame_r '>&nbsp; Md. Zahid Hossain - B M Mahmud Hossain</td>
+				</tr>
+				<tr>
+					<td class='d_1_td p_1_td b_5_td b_5_td_TotalRank d_1_td_banding p_1_td_banding b_5_td_banding b_5_td_banding_TotalRank b_5_td_frame_l '>8</td>
+					<td class='d_1_td p_1_td b_5_td b_5_td_TotalScore d_1_td_banding p_1_td_banding b_5_td_banding b_5_td_banding_TotalScore'>1031.6</td>
+					<td class='d_1_td p_1_td b_5_td b_5_td_TotalPercentage d_1_td_banding p_1_td_banding b_5_td_banding b_5_td_banding_TotalPercentage'>55.1</td>
+					<td class='d_1_td p_1_td b_5_td b_5_td_PlayerNameCount d_1_td_banding p_1_td_banding b_5_td_banding b_5_td_banding_PlayerNameCount b_5_td_frame_r '>&nbsp; Madhav A Kshirsagar - K K Sabherwal</td>
+				</tr>
+				<tr>
+					<td class='d_1_td p_1_td b_5_td b_5_td_TotalRank b_5_td_frame_l '>9</td>
+					<td class='d_1_td p_1_td b_5_td b_5_td_TotalScore'>1030.5</td>
+					<td class='d_1_td p_1_td b_5_td b_5_td_TotalPercentage'>55.0</td>
+					<td class='d_1_td p_1_td b_5_td b_5_td_PlayerNameCount b_5_td_frame_r '>&nbsp; Siddhartha Behura - Arun Kumar Sinha</td>
+				</tr>
+				<tr>
+					<td class='d_1_td p_1_td b_5_td b_5_td_TotalRank d_1_td_banding p_1_td_banding b_5_td_banding b_5_td_banding_TotalRank b_5_td_frame_l '>10</td>
+					<td class='d_1_td p_1_td b_5_td b_5_td_TotalScore d_1_td_banding p_1_td_banding b_5_td_banding b_5_td_banding_TotalScore'>1026.4</td>
+					<td class='d_1_td p_1_td b_5_td b_5_td_TotalPercentage d_1_td_banding p_1_td_banding b_5_td_banding b_5_td_banding_TotalPercentage'>54.8</td>
+					<td class='d_1_td p_1_td b_5_td b_5_td_PlayerNameCount d_1_td_banding p_1_td_banding b_5_td_banding b_5_td_banding_PlayerNameCount b_5_td_frame_r '>&nbsp; Ajit Mukherjee - Asim Mukherjee</td>
+				</tr>
+				<tr>
+					<td class='d_1_td p_1_td b_5_td b_5_td_TotalRank b_5_td_frame_l '>11</td>
+					<td class='d_1_td p_1_td b_5_td b_5_td_TotalScore'>1018.6</td>
+					<td class='d_1_td p_1_td b_5_td b_5_td_TotalPercentage'>54.4</td>
+					<td class='d_1_td p_1_td b_5_td b_5_td_PlayerNameCount b_5_td_frame_r '>&nbsp; Bhalender Singh Nayyar - Sharad Kumar</td>
+				</tr>
+				<tr>
+					<td class='d_1_td p_1_td b_5_td b_5_td_TotalRank d_1_td_banding p_1_td_banding b_5_td_banding b_5_td_banding_TotalRank b_5_td_frame_l '>12</td>
+					<td class='d_1_td p_1_td b_5_td b_5_td_TotalScore d_1_td_banding p_1_td_banding b_5_td_banding b_5_td_banding_TotalScore'>1014.8</td>
+					<td class='d_1_td p_1_td b_5_td b_5_td_TotalPercentage d_1_td_banding p_1_td_banding b_5_td_banding b_5_td_banding_TotalPercentage'>54.2</td>
+					<td class='d_1_td p_1_td b_5_td b_5_td_PlayerNameCount d_1_td_banding p_1_td_banding b_5_td_banding b_5_td_banding_PlayerNameCount b_5_td_frame_r '>&nbsp; Soham Sarkar - Subhasree Basu</td>
+				</tr>
+				<tr>
+					<td class='d_1_td p_1_td b_5_td b_5_td_TotalRank b_5_td_frame_l '>13</td>
+					<td class='d_1_td p_1_td b_5_td b_5_td_TotalScore'>1009.8</td>
+					<td class='d_1_td p_1_td b_5_td b_5_td_TotalPercentage'>107.9</td>
+					<td class='d_1_td p_1_td b_5_td b_5_td_PlayerNameCount b_5_td_frame_r '>«18&nbsp; aaa - bbb</td>
+				</tr>
+				<tr>
+					<td class='d_1_td p_1_td b_5_td b_5_td_TotalRank d_1_td_banding p_1_td_banding b_5_td_banding b_5_td_banding_TotalRank b_5_td_frame_l '>14</td>
+					<td class='d_1_td p_1_td b_5_td b_5_td_TotalScore d_1_td_banding p_1_td_banding b_5_td_banding b_5_td_banding_TotalScore'>1006.7</td>
+					<td class='d_1_td p_1_td b_5_td b_5_td_TotalPercentage d_1_td_banding p_1_td_banding b_5_td_banding b_5_td_banding_TotalPercentage'>53.8</td>
+					<td class='d_1_td p_1_td b_5_td b_5_td_PlayerNameCount d_1_td_banding p_1_td_banding b_5_td_banding b_5_td_banding_PlayerNameCount b_5_td_frame_r '>&nbsp; Ambrish Wadera - Anil Bharihoke</td>
+				</tr>
+				<tr>
+					<td class='d_1_td p_1_td b_5_td b_5_td_TotalRank b_5_td_frame_l '>15</td>
+					<td class='d_1_td p_1_td b_5_td b_5_td_TotalScore'>1004.1</td>
+					<td class='d_1_td p_1_td b_5_td b_5_td_TotalPercentage'>53.6</td>
+					<td class='d_1_td p_1_td b_5_td b_5_td_PlayerNameCount b_5_td_frame_r '>&nbsp; Pradip Ghosh - Sailaja Tahiliani</td>
+				</tr>
+				<tr>
+					<td class='d_1_td p_1_td b_5_td b_5_td_TotalRank d_1_td_banding p_1_td_banding b_5_td_banding  b_5_td_frame_b b_5_td_banding_TotalRank b_5_td_frame_l '>16</td>
+					<td class='d_1_td p_1_td b_5_td b_5_td_TotalScore d_1_td_banding p_1_td_banding b_5_td_banding  b_5_td_frame_b b_5_td_banding_TotalScore'>998.5</td>
+					<td class='d_1_td p_1_td b_5_td b_5_td_TotalPercentage d_1_td_banding p_1_td_banding b_5_td_banding  b_5_td_frame_b b_5_td_banding_TotalPercentage'>53.3</td>
+					<td class='d_1_td p_1_td b_5_td b_5_td_PlayerNameCount d_1_td_banding p_1_td_banding b_5_td_banding  b_5_td_frame_b b_5_td_banding_PlayerNameCount b_5_td_frame_r '>&nbsp; S M Patnaik - Naveen Kumar</td>
+				</tr>
+			</table>
+		</td>
+	</tr>
+</table>
+
+
+</body>
+</html>

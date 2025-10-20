@@ -1,0 +1,140 @@
+<SCRIPT Language="JavaScript">
+
+    function hidecursor()
+    {
+        document.body.style.cursor = 'none';
+    }
+
+    function scrollbegin()
+    {
+        yDocStart    = 1;
+        nPauseBegin  = 15000;
+        nPauseMiddle = 15000;
+        nPauseEnd    = 15000;
+        setTimeout("scrolldown()", nPauseBegin);
+    }
+
+    function scrolldown()
+    {
+        yDocMax      = document.body.scrollHeight;
+        yWindowMax   = document.body.clientHeight;
+
+        if(yWindowMax >= yDocMax)
+        {
+            scrollend();
+            return;
+        }
+
+        yDoc = yDocStart + yWindowMax - 30;
+        scroll(1, yDoc);
+
+        if(yDoc < yDocMax)
+        {
+            yDocStart = yDoc;
+            setTimeout("scrolldown()", nPauseMiddle);
+        }
+        else  scrollend();
+    }
+
+    function scrollend()
+    {
+        window.location = "_display_a_1.htm?rl=true&r=" + Math.random();                                                                                                                                                                                        
+    }
+
+</SCRIPT>
+
+
+<html>
+
+
+<head>
+	<title></title>
+	<link href='_display_a_x.css' rel=stylesheet type=text/css>
+</head>
+
+
+<body class='p_1_body' onLoad="scrollbegin();">
+
+
+<!-- p_1 -->
+
+<table class='p_1_table'>
+
+
+<!-- b_1 -->
+
+	<tr class='b_1_tr'>
+		<td class='b_1_td'>
+			<table class='b_1_table'>
+				<tr>
+					<td class='b_1_td_lmr b_1_td_left'>Try with add table</td>
+					<td class='b_1_td_lmr b_1_td_right'>Session 2</td>
+				</tr>
+			</table>
+		</td>
+	</tr>
+
+
+<!-- b_2 -->
+
+	<tr class='b_2_tr'>
+		<td class='b_2_td'>
+			<table class='b_2_table'>
+				<tr>
+					<td class='b_2_td_lmr b_2_td_left'>2025-10-16</td>
+				</tr>
+			</table>
+		</td>
+	</tr>
+
+
+<!-- b_3 -->
+
+	<tr class='b_3_tr'>
+		<td class='b_3_td'>
+			<table class='b_3_table'>
+				<tr>
+					<td class='b_3_td_lmr b_3_td_left'>33 tables, 65 pairs, 1 phantom pair. Number of boards: 36. Average: 936.0. Bye (*) awards recorded percentage. Total score not levelled - some pairs («) have played fewer boards than others.</td>
+				</tr>
+			</table>
+		</td>
+	</tr>
+
+
+<!-- b_4 -->
+
+	<tr class='b_4_tr'>
+		<td class='b_4_td'>
+			<table class='b_4_table'>
+				<tr>
+				</tr>
+			</table>
+		</td>
+	</tr>
+
+
+<!-- b_5 -->
+
+	<tr class='b_5_tr'>
+		<td class='b_5_td'>
+			<table class='b_5_table'>
+				<tr>
+					<td class='d_1_td p_1_td b_5_td b_5_td_TotalRank d_1_td_title p_1_td_title b_5_td_title  b_5_td_frame_t b_5_td_title_TotalRank b_5_td_frame_l '>RANK</td>
+					<td class='d_1_td p_1_td b_5_td b_5_td_TotalScore d_1_td_title p_1_td_title b_5_td_title  b_5_td_frame_t b_5_td_title_TotalScore'>SCORE</td>
+					<td class='d_1_td p_1_td b_5_td b_5_td_TotalPercentage d_1_td_title p_1_td_title b_5_td_title  b_5_td_frame_t b_5_td_title_TotalPercentage'>%</td>
+					<td class='d_1_td p_1_td b_5_td b_5_td_PlayerNameCount d_1_td_title p_1_td_title b_5_td_title  b_5_td_frame_t b_5_td_title_PlayerNameCount b_5_td_frame_r '>NAME</td>
+				</tr>
+				<tr>
+					<td class='d_1_td p_1_td b_5_td b_5_td_TotalRank b_5_td_frame_b  b_5_td_frame_l '>65</td>
+					<td class='d_1_td p_1_td b_5_td b_5_td_TotalScore b_5_td_frame_b '>720.3</td>
+					<td class='d_1_td p_1_td b_5_td b_5_td_TotalPercentage b_5_td_frame_b '>38.5</td>
+					<td class='d_1_td p_1_td b_5_td b_5_td_PlayerNameCount b_5_td_frame_b  b_5_td_frame_r '>&nbsp; J Pratihari - I Khan</td>
+				</tr>
+			</table>
+		</td>
+	</tr>
+</table>
+
+
+</body>
+</html>
